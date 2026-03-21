@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Cham75
-- 👀 I’m interested in AI, Machine Learning
+- 👀 I’m interested in cloud engineering, ml, ai..
 
 <!---
 Cham75/Cham75 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
