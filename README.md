@@ -1,12 +1,16 @@
-# Cloud, AI & Machine Learning
+[**Personal website & portfolio ↗**](https://hserraj.github.io/)
 
-Interested in **Cloud Architecture, Generative & Agentic AI, Machine Learning and AI Infrastructure**.
+---
 
-Currently exploring GPU-cluster networking through an **AI Cloud Networking Lab** designed for NVIDIA DSX Air (Cumulus Linux, leaf-spine architecture, BGP & ECMP).
+**Engineer by mindset. Solution Architect by profession. Builder by instinct. Lifelong learner.**
 
-my website: https://hserraj.github.io/
+Drawn to ambitious ideas, complex challenges and questioning the status quo. Passionate about cloud, data, AI, machine learning, business and strategy.
 
-## Certifications
+Driven by curiosity and the pursuit of mastery. I value independent thinking, intellectual honesty, learning from others and turning ideas into reality.
+
+**Technical interests:** Agentic AI · Cloud Architecture · Machine Learning · AI Infrastructure & NVIDIA GPU networking
+
+### Certifications
 
 - AWS Certified Generative AI Developer – Professional
 - Microsoft Certified: Azure Solutions Architect Expert
