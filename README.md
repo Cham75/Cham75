@@ -4,7 +4,7 @@ Interested in **Cloud Architecture, Generative & Agentic AI, Machine Learning an
 
 Currently exploring GPU-cluster networking through an **AI Cloud Networking Lab** designed for NVIDIA DSX Air (Cumulus Linux, leaf-spine architecture, BGP & ECMP).
 
-[Personal portfolio](https://hserraj.github.io/)
+my website: https://hserraj.github.io/
 
 ## Certifications
 
